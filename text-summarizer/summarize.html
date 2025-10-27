@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Summarization</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <h1>Text Summarizer</h1>
+
+    <label for="inputType">Choose input type:</label>
+    <select id="inputType" onchange="toggleInputFields()">
+        <option value="text">Enter Text</option>
+        <option value="pdf">Upload PDF</option>
+        <option value="url">Enter URL</option>
+    </select>
+
+    <!-- Text Input -->
+    <div id="textInput">
+        <textarea id="inputText" placeholder="Enter text here..."></textarea>
+    </div>
+
+    <!-- PDF Upload -->
+    <div id="pdfInput" style="display: none;">
+        <input type="file" id="pdfFile" accept=".pdf">
+    </div>
+
+    <!-- URL Input -->
+    <div id="urlInput" style="display: none;">
+        <input type="text" id="inputURL" placeholder="Enter URL here...">
+    </div>
+
+    <button onclick="summarizeText()">Summarize</button>
+
+    <h2>Summary:</h2>
+    <p id="summary"></p>
+</body>
+</html>
